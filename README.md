@@ -47,6 +47,10 @@ make -C wii test                   # tests on the computer
 cp wii/boot.dol data/wii/boot.dol  # the one the site gives to players
 ```
 
+### Live on Discord
+
+With `PROTARPC_URL` and `PROTARPC_SECRET` in `.env`, Protag tells [ProtaRPC](https://github.com/Protarium-Network/ProtaRPC) when RiftWii or a USB loader starts a game. Players who also use ProtaRPC then see it live on Discord. Discs started from the Wii Menu are only known afterwards, so start those with RiftWii.
+
 ## Credits and licence
 
 Protag is a modified version of [RiiTag-Next by t0g3pii](https://github.com/t0g3pii/RiiTag-Next), a fork of [RiiTag-Next by RiiConnect24](https://github.com/RiiConnect24/RiiTag-Next). Protarium changed it in December 2026: new design and name, Docker setup, bot access, and security and privacy fixes. The people who made RiiTag are on the site's Credits page.

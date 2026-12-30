@@ -29,6 +29,9 @@ services:
       BOT_SECRET: ${BOT_SECRET:-}
       DISCORD_CLIENT_ID: ${DISCORD_CLIENT_ID}
       DISCORD_CLIENT_SECRET: ${DISCORD_CLIENT_SECRET}
+      # only to show Wii games on Discord
+      PROTARPC_URL: ${PROTARPC_URL:-}
+      PROTARPC_SECRET: ${PROTARPC_SECRET:-}
       # only for Miis by PNID
       NNID_CLIENT_ID: ${NNID_CLIENT_ID:-}
       NNID_CLIENT_SECRET: ${NNID_CLIENT_SECRET:-}

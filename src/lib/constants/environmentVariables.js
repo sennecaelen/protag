@@ -4,6 +4,8 @@ const ENV = Object.freeze({
   DISCORD_CLIENT_SECRET: process.env.DISCORD_CLIENT_SECRET,
   IRON_SECRET: process.env.IRON_SECRET,
   IS_DEV: process.env.NODE_ENV === 'development',
+  PROTARPC_SECRET: process.env.PROTARPC_SECRET,
+  PROTARPC_URL: process.env.PROTARPC_URL,
   STAGING: process.env.NEXT_PUBLIC_STAGING,
   TWITTER_API_KEY: process.env.TWITTER_API_KEY,
   TWITTER_API_SECRET: process.env.TWITTER_API_SECRET_KEY,

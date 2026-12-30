@@ -11,6 +11,7 @@ import {
 } from '@/lib/utils/riitagUtils';
 import CONSOLE from '@/lib/constants/console';
 import logger from '@/lib/logger';
+import { tellProtaRPC } from '@/lib/utils/protarpc';
 import { makeBanner } from '@/lib/riitag/banner';
 import { getUserByRandKey } from '@/lib/utils/databaseUtils';
 
@@ -57,6 +58,9 @@ async function addWiiGame(request, response) {
   game = await resolveWiiGameId(game);
   const gameName = await getWiiGameName(game);
   logger.info({ game, gameName }, 'Wii update request');
+
+  // With "started" the player has just finished. Don't let the Wii wait for this.
+  tellProtaRPC(user, game, gameName, started === undefined);
 
   try {
     if (
